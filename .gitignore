@@ -1,0 +1,14 @@
+# Arquivo de texto grande (gerado localmente, nao versionado)
+texto_grande.txt
+
+# Binario compilado
+meu_exe
+meu_exe.exe
+
+# Diretorio de build do CMake
+build/
+build-tsan/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
